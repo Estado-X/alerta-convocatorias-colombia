@@ -1,6 +1,20 @@
 {
   "cambios": [
     {
+      "slug": "icetex-becas-vigentes-en-el-exterior",
+      "nombre": "ICETEX · becas vigentes en el exterior",
+      "url": "https://web.icetex.gov.co/becas/becas-para-estudios-en-el-exterior/becas-vigentes",
+      "fecha": "2026-12-04T18:03:46+00:00",
+      "fecha_texto": "04/12/2026 1:03 p. m.",
+      "agregadas": [
+        "Fecha de actualización: 04 de diciembre de 2026",
+        "Beca del 100 % en matrícula para curso corto presencial para servidores públicos en Singapur: “Carbon Markets: Implementing Article 6 of the Paris Agreement” - Singapore Cooperation Programme"
+      ],
+      "agregadas_n": 2,
+      "quitadas_n": 1,
+      "aviso": "https://github.com/Estado-X/alerta-convocatorias-colombia/issues/17"
+    },
+    {
       "slug": "minciencias-convocatorias",
       "nombre": "MinCiencias · convocatorias",
       "url": "https://minciencias.gov.co/convocatorias/todas",
