@@ -4,6 +4,17 @@
       "slug": "icetex-becas-vigentes-en-el-exterior",
       "nombre": "ICETEX · becas vigentes en el exterior",
       "url": "https://web.icetex.gov.co/becas/becas-para-estudios-en-el-exterior/becas-vigentes",
+      "fecha": "2026-12-06T17:56:33+00:00",
+      "fecha_texto": "06/12/2026 12:56 p. m.",
+      "agregadas": [],
+      "agregadas_n": 0,
+      "quitadas_n": 1,
+      "aviso": "https://github.com/Estado-X/alerta-convocatorias-colombia/issues/21"
+    },
+    {
+      "slug": "icetex-becas-vigentes-en-el-exterior",
+      "nombre": "ICETEX · becas vigentes en el exterior",
+      "url": "https://web.icetex.gov.co/becas/becas-para-estudios-en-el-exterior/becas-vigentes",
       "fecha": "2026-12-05T18:03:56+00:00",
       "fecha_texto": "05/12/2026 1:03 p. m.",
       "agregadas": [
