@@ -4,6 +4,33 @@
       "slug": "icetex-becas-vigentes-en-el-exterior",
       "nombre": "ICETEX · becas vigentes en el exterior",
       "url": "https://web.icetex.gov.co/becas/becas-para-estudios-en-el-exterior/becas-vigentes",
+      "fecha": "2026-12-10T00:09:39+00:00",
+      "fecha_texto": "09/12/2026 7:09 p. m.",
+      "agregadas": [
+        "Fecha de actualización: 09 de diciembre de 2026",
+        "Beca del 100 % para curso corto presencial \"Data Analytics using Power BI, Tableau & Advance Excel in Government Sector\" (Análisis de datos con Power BI, Tableau y Excel avanzado en el sector gubernamental) para servidores públicos, en el Arun Jaitley National Institute of Financial Management (AJNIFM), India – Programa ITEC del Gobierno de la India"
+      ],
+      "agregadas_n": 2,
+      "quitadas_n": 1,
+      "aviso": "https://github.com/Estado-X/alerta-convocatorias-colombia/issues/28"
+    },
+    {
+      "slug": "colfuturo-programa-credito-beca",
+      "nombre": "Colfuturo · programa crédito-beca",
+      "url": "https://www.colfuturo.org/programas/credito-beca/informacion-general",
+      "fecha": "2026-12-10T00:09:39+00:00",
+      "fecha_texto": "09/12/2026 7:09 p. m.",
+      "agregadas": [
+        "Anuario"
+      ],
+      "agregadas_n": 1,
+      "quitadas_n": 1,
+      "aviso": "https://github.com/Estado-X/alerta-convocatorias-colombia/issues/29"
+    },
+    {
+      "slug": "icetex-becas-vigentes-en-el-exterior",
+      "nombre": "ICETEX · becas vigentes en el exterior",
+      "url": "https://web.icetex.gov.co/becas/becas-para-estudios-en-el-exterior/becas-vigentes",
       "fecha": "2026-12-07T22:57:06+00:00",
       "fecha_texto": "07/12/2026 5:57 p. m.",
       "agregadas": [
