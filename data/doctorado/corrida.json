@@ -1,7 +1,18 @@
 {
-  "fecha": "2026-12-11T02:41:32+00:00",
-  "fecha_texto": "10/12/2026 9:41 p. m.",
+  "fecha": "2026-12-12T02:32:48+00:00",
+  "fecha_texto": "11/12/2026 9:32 p. m.",
   "revisadas": 8,
-  "cambios": 1,
-  "errores": []
+  "cambios": 2,
+  "errores": [
+    {
+      "slug": "icetex-calendario-de-posgrado-en-el-pais",
+      "nombre": "ICETEX · calendario de posgrado en el país",
+      "error": "ValueError: la página no trae texto legible (¿carga todo con JavaScript?)"
+    },
+    {
+      "slug": "icetex-calendario-de-posgrado-en-el-exterior",
+      "nombre": "ICETEX · calendario de posgrado en el exterior",
+      "error": "ValueError: la página no trae texto legible (¿carga todo con JavaScript?)"
+    }
+  ]
 }

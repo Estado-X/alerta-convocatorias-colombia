@@ -1,6 +1,39 @@
 {
   "cambios": [
     {
+      "slug": "icetex-becas-vigentes-en-el-exterior",
+      "nombre": "ICETEX · becas vigentes en el exterior",
+      "url": "https://web.icetex.gov.co/becas/becas-para-estudios-en-el-exterior/becas-vigentes",
+      "fecha": "2026-12-12T02:32:48+00:00",
+      "fecha_texto": "11/12/2026 9:32 p. m.",
+      "agregadas": [
+        "Fecha de actualización: 11 de diciembre de 2026",
+        "Beca del 100 % en matrícula para curso corto presencial para servidores públicos en Singapur: “Digital Solutions for TVET” - Singapore Cooperation Programme"
+      ],
+      "agregadas_n": 2,
+      "quitadas_n": 1,
+      "aviso": "https://github.com/Estado-X/alerta-convocatorias-colombia/issues/31"
+    },
+    {
+      "slug": "fulbright-colombia-programas",
+      "nombre": "Fulbright Colombia · programas",
+      "url": "https://fulbright.edu.co/programas/",
+      "fecha": "2026-12-12T02:32:48+00:00",
+      "fecha_texto": "11/12/2026 9:32 p. m.",
+      "agregadas": [
+        "Enlace a: Para Colombianos",
+        "Enlace a: Para Estadounidenses",
+        "Enlace a Youtube",
+        "Enlace a Facebook",
+        "Enlace a X",
+        "Enlace a LinkedIn",
+        "Enlace a Instagram"
+      ],
+      "agregadas_n": 7,
+      "quitadas_n": 7,
+      "aviso": "https://github.com/Estado-X/alerta-convocatorias-colombia/issues/32"
+    },
+    {
       "slug": "colfuturo-programa-credito-beca",
       "nombre": "Colfuturo · programa crédito-beca",
       "url": "https://www.colfuturo.org/programas/credito-beca/informacion-general",

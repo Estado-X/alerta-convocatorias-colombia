@@ -1,7 +1,13 @@
 {
-  "fecha": "2026-12-11T02:41:25+00:00",
-  "fecha_texto": "10/12/2026 9:41 p. m.",
+  "fecha": "2026-12-12T02:32:40+00:00",
+  "fecha_texto": "11/12/2026 9:32 p. m.",
   "revisadas": 9,
   "cambios": 0,
-  "errores": []
+  "errores": [
+    {
+      "slug": "icetex-becas-vigentes-en-el-exterior",
+      "nombre": "ICETEX · becas vigentes en el exterior",
+      "error": "ValueError: la página no trae texto legible (¿carga todo con JavaScript?)"
+    }
+  ]
 }
