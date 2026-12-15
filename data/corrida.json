@@ -1,13 +1,7 @@
 {
-  "fecha": "2026-12-14T01:00:38+00:00",
-  "fecha_texto": "13/12/2026 8:00 p. m.",
+  "fecha": "2026-12-15T06:44:02+00:00",
+  "fecha_texto": "15/12/2026 1:44 a. m.",
   "revisadas": 9,
-  "cambios": 0,
-  "errores": [
-    {
-      "slug": "fondo-emprender-sena",
-      "nombre": "Fondo Emprender (SENA)",
-      "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
-    }
-  ]
+  "cambios": 1,
+  "errores": []
 }
