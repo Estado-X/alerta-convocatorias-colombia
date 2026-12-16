@@ -1,7 +1,13 @@
 {
-  "fecha": "2026-12-15T06:44:14+00:00",
-  "fecha_texto": "15/12/2026 1:44 a. m.",
+  "fecha": "2026-12-16T04:22:40+00:00",
+  "fecha_texto": "15/12/2026 11:22 p. m.",
   "revisadas": 8,
   "cambios": 1,
-  "errores": []
+  "errores": [
+    {
+      "slug": "fulbright-colombia-programas",
+      "nombre": "Fulbright Colombia · programas",
+      "error": "URLError: <urlopen error timed out>"
+    }
+  ]
 }
