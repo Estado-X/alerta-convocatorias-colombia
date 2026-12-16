@@ -1,13 +1,23 @@
 {
-  "fecha": "2026-12-16T04:22:40+00:00",
-  "fecha_texto": "15/12/2026 11:22 p. m.",
+  "fecha": "2026-12-16T19:28:59+00:00",
+  "fecha_texto": "16/12/2026 2:28 p. m.",
   "revisadas": 8,
-  "cambios": 1,
+  "cambios": 0,
   "errores": [
     {
-      "slug": "fulbright-colombia-programas",
-      "nombre": "Fulbright Colombia · programas",
-      "error": "URLError: <urlopen error timed out>"
+      "slug": "icetex-calendario-de-posgrado-en-el-pais",
+      "nombre": "ICETEX · calendario de posgrado en el país",
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+    },
+    {
+      "slug": "icetex-calendario-de-posgrado-en-el-exterior",
+      "nombre": "ICETEX · calendario de posgrado en el exterior",
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+    },
+    {
+      "slug": "icetex-becas-vigentes-en-el-exterior",
+      "nombre": "ICETEX · becas vigentes en el exterior",
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
     }
   ]
 }
