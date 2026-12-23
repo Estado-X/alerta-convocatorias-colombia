@@ -1,6 +1,30 @@
 {
   "cambios": [
     {
+      "slug": "fondo-accion-convocatorias",
+      "nombre": "Fondo Acción · convocatorias",
+      "url": "https://fondoaccion.org/convocatorias/",
+      "fecha": "2026-12-23T16:41:12+00:00",
+      "fecha_texto": "23/12/2026 11:41 a. m.",
+      "agregadas": [
+        "Convocatoria Oficial de enlace región Pacífico",
+        "Inicio: 23/12/2026",
+        "Cierre: 08/01/2027",
+        "Convocatoria Oficial de enlace región Orinoquia",
+        "Convocatoria Oficial de enlace región Caribe",
+        "Especialista en Comunicaciones y Gestión del Conocimiento",
+        "Especialista en Monitoreo, Evaluación y Marco de Resultados",
+        "Especialista en Participación de Partes Interesadas y Consulta",
+        "Economista Agrícola",
+        "Experto/a en Diseño de Mecanismos de Financiamiento",
+        "Experto/a en Género e Inclusión Social",
+        "Especialista en salvaguardas ambientales y sociales"
+      ],
+      "agregadas_n": 12,
+      "quitadas_n": 10,
+      "aviso": "https://github.com/Estado-X/alerta-convocatorias-colombia/issues/39"
+    },
+    {
       "slug": "fundacion-bolivar-davivienda-convocatorias",
       "nombre": "Fundación Bolívar Davivienda · convocatorias",
       "url": "https://www.fundacionbolivardavivienda.org/convocatorias/",

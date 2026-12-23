@@ -1,13 +1,13 @@
 {
-  "generado": "2026-12-22T16:53:30+00:00",
-  "generado_texto": "22/12/2026 11:53 a. m.",
+  "generado": "2026-12-23T16:41:21+00:00",
+  "generado_texto": "23/12/2026 11:41 a. m.",
   "fuentes": [
     {
       "slug": "minciencias-convocatorias-de-formacion",
       "nombre": "MinCiencias · convocatorias de formación",
       "url": "https://minciencias.gov.co/convocatorias/todas",
-      "ultima_revision": "2026-12-22T16:53:30+00:00",
-      "ultima_revision_texto": "22/12/2026 11:53 a. m.",
+      "ultima_revision": "2026-12-23T16:41:21+00:00",
+      "ultima_revision_texto": "23/12/2026 11:41 a. m.",
       "ultimo_cambio": null,
       "ultimo_cambio_texto": null,
       "vigilada_desde": "2026-11-17T21:01:50+00:00",
@@ -21,8 +21,8 @@
       "slug": "minciencias-formacion-y-vinculacion",
       "nombre": "MinCiencias · formación y vinculación",
       "url": "https://minciencias.gov.co/oferta_institucional/formacion_vinculacion",
-      "ultima_revision": "2026-12-22T16:53:30+00:00",
-      "ultima_revision_texto": "22/12/2026 11:53 a. m.",
+      "ultima_revision": "2026-12-23T16:41:21+00:00",
+      "ultima_revision_texto": "23/12/2026 11:41 a. m.",
       "ultimo_cambio": "2026-11-25T20:24:55+00:00",
       "ultimo_cambio_texto": "25/11/2026 3:24 p. m.",
       "vigilada_desde": "2026-11-17T21:01:50+00:00",
@@ -46,8 +46,8 @@
       "estado": "error",
       "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
       "ultimas_agregadas": [],
-      "intento_fallido": "2026-12-22T16:53:30+00:00",
-      "intento_fallido_texto": "22/12/2026 11:53 a. m."
+      "intento_fallido": "2026-12-23T16:41:21+00:00",
+      "intento_fallido_texto": "23/12/2026 11:41 a. m."
     },
     {
       "slug": "icetex-calendario-de-posgrado-en-el-exterior",
@@ -63,8 +63,8 @@
       "estado": "error",
       "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
       "ultimas_agregadas": [],
-      "intento_fallido": "2026-12-22T16:53:30+00:00",
-      "intento_fallido_texto": "22/12/2026 11:53 a. m."
+      "intento_fallido": "2026-12-23T16:41:21+00:00",
+      "intento_fallido_texto": "23/12/2026 11:41 a. m."
     },
     {
       "slug": "icetex-becas-vigentes-en-el-exterior",
@@ -83,15 +83,15 @@
         "Fecha de actualización: 15 de diciembre de 2026",
         "Beca del 100 % para curso corto presencial \"Innovative Strategies to Facilitate Integration of Farmers with Market\" (Estrategias innovadoras para facilitar la integración de los agricultores con el mercado), en el National Institute of Agricultural Extension Management (MANAGE), India – Programa ITEC del Gobierno de la India"
       ],
-      "intento_fallido": "2026-12-22T16:53:30+00:00",
-      "intento_fallido_texto": "22/12/2026 11:53 a. m."
+      "intento_fallido": "2026-12-23T16:41:21+00:00",
+      "intento_fallido_texto": "23/12/2026 11:41 a. m."
     },
     {
       "slug": "colfuturo-programa-credito-beca",
       "nombre": "Colfuturo · programa crédito-beca",
       "url": "https://www.colfuturo.org/programas/credito-beca/informacion-general",
-      "ultima_revision": "2026-12-22T16:53:30+00:00",
-      "ultima_revision_texto": "22/12/2026 11:53 a. m.",
+      "ultima_revision": "2026-12-23T16:41:21+00:00",
+      "ultima_revision_texto": "23/12/2026 11:41 a. m.",
       "ultimo_cambio": "2026-12-11T02:41:32+00:00",
       "ultimo_cambio_texto": "10/12/2026 9:41 p. m.",
       "vigilada_desde": "2026-11-17T21:01:50+00:00",
@@ -109,8 +109,8 @@
       "slug": "fulbright-colombia-programas",
       "nombre": "Fulbright Colombia · programas",
       "url": "https://fulbright.edu.co/programas/",
-      "ultima_revision": "2026-12-22T16:53:30+00:00",
-      "ultima_revision_texto": "22/12/2026 11:53 a. m.",
+      "ultima_revision": "2026-12-23T16:41:21+00:00",
+      "ultima_revision_texto": "23/12/2026 11:41 a. m.",
       "ultimo_cambio": "2026-12-12T02:32:48+00:00",
       "ultimo_cambio_texto": "11/12/2026 9:32 p. m.",
       "vigilada_desde": "2026-11-17T21:01:50+00:00",
@@ -132,8 +132,8 @@
       "slug": "fundacion-carolina-becas-de-doctorado",
       "nombre": "Fundación Carolina · becas de doctorado",
       "url": "https://www.fundacioncarolina.es/formacion/becas-de-doctorado-y-estancias-cortas-postdoctorales/",
-      "ultima_revision": "2026-12-22T16:53:30+00:00",
-      "ultima_revision_texto": "22/12/2026 11:53 a. m.",
+      "ultima_revision": "2026-12-23T16:41:21+00:00",
+      "ultima_revision_texto": "23/12/2026 11:41 a. m.",
       "ultimo_cambio": null,
       "ultimo_cambio_texto": null,
       "vigilada_desde": "2026-11-17T21:01:50+00:00",
