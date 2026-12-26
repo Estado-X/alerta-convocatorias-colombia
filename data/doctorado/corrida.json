@@ -1,23 +1,23 @@
 {
-  "fecha": "2026-12-25T16:39:16+00:00",
-  "fecha_texto": "25/12/2026 11:39 a. m.",
+  "fecha": "2026-12-26T15:44:34+00:00",
+  "fecha_texto": "26/12/2026 10:44 a. m.",
   "revisadas": 8,
   "cambios": 0,
   "errores": [
     {
       "slug": "icetex-calendario-de-posgrado-en-el-pais",
       "nombre": "ICETEX · calendario de posgrado en el país",
-      "error": "URLError: <urlopen error timed out>"
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
     },
     {
       "slug": "icetex-calendario-de-posgrado-en-el-exterior",
       "nombre": "ICETEX · calendario de posgrado en el exterior",
-      "error": "URLError: <urlopen error timed out>"
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
     },
     {
       "slug": "icetex-becas-vigentes-en-el-exterior",
       "nombre": "ICETEX · becas vigentes en el exterior",
-      "error": "URLError: <urlopen error timed out>"
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
     }
   ]
 }
