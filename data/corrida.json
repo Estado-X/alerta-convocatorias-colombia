@@ -1,6 +1,6 @@
 {
-  "fecha": "2026-12-27T16:16:50+00:00",
-  "fecha_texto": "27/12/2026 11:16 a. m.",
+  "fecha": "2026-12-28T20:04:55+00:00",
+  "fecha_texto": "28/12/2026 3:04 p. m.",
   "revisadas": 9,
   "cambios": 0,
   "errores": [
@@ -8,11 +8,6 @@
       "slug": "icetex-becas-vigentes-en-el-exterior",
       "nombre": "ICETEX · becas vigentes en el exterior",
       "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
-    },
-    {
-      "slug": "fondo-emprender-sena",
-      "nombre": "Fondo Emprender (SENA)",
-      "error": "TimeoutError: The read operation timed out"
     }
   ]
 }
