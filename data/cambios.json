@@ -1,6 +1,42 @@
 {
   "cambios": [
     {
+      "slug": "minciencias-convocatorias",
+      "nombre": "MinCiencias · convocatorias",
+      "url": "https://minciencias.gov.co/convocatorias/todas",
+      "fecha": "2026-12-29T17:19:20+00:00",
+      "fecha_texto": "29/12/2026 12:19 p. m.",
+      "agregadas": [
+        "Dirección",
+        "Avenida Calle 26 No. 57 - 83, Torre 8, pisos 2 al 6, Bogotá, Colombia",
+        "Código postal",
+        "111321",
+        "Lunes a jueves, 8:00 a. m. a 5:00 p. m. Viernes, 7:00 a. m. a 4:00 p. m. Jornada continua",
+        "Correo",
+        "atencionalciudadano@minciencias.gov.co",
+        "Teléfono",
+        "(+57) (601) 625 8480, ext. 2081",
+        "Línea gratuita",
+        "01 8000 914 446",
+        "Línea anticorrupción",
+        "01 800 914 446",
+        "Notificaciones judiciales",
+        "Formulario de peticiones, quejas, reclamos y denuncias",
+        "Síguenos",
+        "Facebook (abre en una pestaña nueva)",
+        "X (abre en una pestaña nueva)",
+        "Instagram (abre en una pestaña nueva)",
+        "YouTube (abre en una pestaña nueva)",
+        "LinkedIn (abre en una pestaña nueva)",
+        "Noticias por RSS",
+        "Centro de Relevo (abre en una pestaña nueva)",
+        "ConVerTIC (abre en una pestaña nueva)"
+      ],
+      "agregadas_n": 24,
+      "quitadas_n": 31,
+      "aviso": "https://github.com/Estado-X/alerta-convocatorias-colombia/issues/40"
+    },
+    {
       "slug": "fondo-accion-convocatorias",
       "nombre": "Fondo Acción · convocatorias",
       "url": "https://fondoaccion.org/convocatorias/",
